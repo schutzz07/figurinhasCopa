@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MyCollection Manager - Copa do Mundo</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>⚽ MyCollection Manager</h1>
+    <p>Coleção de Figurinhas da Copa</p>
+</header>
+
+<section class="painel">
+    <div class="box">
+        <h2 id="totalItens">0</h2>
+        <span>Total de Figurinhas</span>
+    </div>
+
+    <div class="box">
+        <h2 id="totalRepetidos">0</h2>
+        <span>Figurinhas Repetidas</span>
+    </div>
+
+    <div class="box">
+        <h2 id="itensUnicos">0</h2>
+        <span>Figurinhas Únicas</span>
+    </div>
+</section>
+
+<section class="formulario">
+    <h2>Cadastrar Figurinha</h2>
+
+    <input type="text" id="nome" placeholder="Nome da figurinha">
+
+    <input type="text" id="imagem" placeholder="URL da imagem">
+
+    <select id="raridade">
+        <option>Comum</option>
+        <option>Rara</option>
+        <option>Lendária</option>
+    </select>
+
+<select id="selecao">
+    <option>Argentina</option>
+    <option>Austrália</option>
+    <option>Áustria</option>
+    <option>Bélgica</option>
+    <option>Brasil</option>
+    <option>Canadá</option>
+    <option>Camarões</option>
+    <option>Colômbia</option>
+    <option>Costa Rica</option>
+    <option>Croácia</option>
+    <option>Dinamarca</option>
+    <option>Egito</option>
+    <option>Equador</option>
+    <option>Espanha</option>
+    <option>Estados Unidos</option>
+    <option>França</option>
+    <option>Gana</option>
+    <option>Holanda</option>
+    <option>Inglaterra</option>
+    <option>Irã</option>
+    <option>Itália</option>
+    <option>Japão</option>
+    <option>Coreia do Sul</option>
+    <option>Marrocos</option>
+    <option>México</option>
+    <option>Nigéria</option>
+    <option>Noruega</option>
+    <option>Nova Zelândia</option>
+    <option>Panamá</option>
+    <option>Paraguai</option>
+    <option>Peru</option>
+    <option>Polônia</option>
+    <option>Portugal</option>
+    <option>Senegal</option>
+    <option>Sérvia</option>
+    <option>Suécia</option>
+    <option>Suíça</option>
+    <option>Tunísia</option>
+    <option>Turquia</option>
+    <option>Ucrânia</option>
+    <option>Uruguai</option>
+    <option>Venezuela</option>
+    <option>Chile</option>
+    <option>Arábia Saudita</option>
+    <option>Catar</option>
+    <option>Emirados Árabes Unidos</option>
+    <option>Argélia</option>
+    <option>África do Sul</option>
+</select>
+
+    <label class="checkbox-container">
+        <input type="checkbox" id="repetida">
+        <span>Figurinha repetida</span>
+    </label>
+
+    <button id="btnAdicionar">
+        Adicionar Figurinha
+    </button>
+</section>
+
+<section class="busca">
+    <input type="text" id="pesquisa" placeholder="🔎 Procurar figurinha...">
+</section>
+
+<section id="colecao"></section>
+
+<script src="script.js"></script>
+
+</body>
+</html>

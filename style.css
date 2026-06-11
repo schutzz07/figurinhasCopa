@@ -1,0 +1,217 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:linear-gradient(135deg,#00205B,#0057B8);
+    min-height:100vh;
+    color:white;
+    padding:20px;
+}
+
+header{
+    text-align:center;
+    margin-bottom:30px;
+}
+
+header h1{
+    font-size:3rem;
+}
+
+header p{
+    opacity:.8;
+}
+
+.painel{
+    display:flex;
+    justify-content:center;
+    gap:20px;
+    flex-wrap:wrap;
+    margin-bottom:30px;
+}
+
+.box{
+    background:white;
+    color:black;
+    width:200px;
+    padding:20px;
+    border-radius:15px;
+    text-align:center;
+    box-shadow:0 0 15px rgba(0,0,0,.3);
+}
+
+.box h2{
+    font-size:2rem;
+    color:#0057B8;
+}
+
+.formulario{
+    background:white;
+    color:black;
+    max-width:700px;
+    margin:auto;
+    padding:20px;
+    border-radius:15px;
+}
+
+.formulario h2{
+    margin-bottom:15px;
+}
+
+.formulario input,
+.formulario select{
+    width:100%;
+    padding:12px;
+    margin:8px 0;
+    border-radius:8px;
+    border:1px solid #ccc;
+}
+
+.formulario button{
+    width:100%;
+    padding:12px;
+    margin-top:10px;
+    background:#FFD700;
+    border:none;
+    border-radius:8px;
+    cursor:pointer;
+    font-weight:bold;
+}
+
+.formulario button:hover{
+    transform:scale(1.03);
+}
+
+.busca{
+    max-width:700px;
+    margin:20px auto;
+}
+
+.busca input{
+    width:100%;
+    padding:12px;
+    border:none;
+    border-radius:8px;
+}
+
+#colecao{
+    margin-top:30px;
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(180px,220px));
+    justify-content:center;
+    gap:15px;
+}
+
+.card{
+    background:white;
+    color:black;
+    border-radius:15px;
+    overflow:hidden;
+    box-shadow:0 0 15px rgba(0,0,0,.3);
+    transition:.3s;
+}
+
+.card:hover{
+    transform:translateY(-5px);
+}
+
+.card img{
+    width:100%;
+    height:180px;
+    object-fit:contain;
+    background:#f5f5f5;
+    padding:5px;
+}
+
+.info{
+    padding: 10px;
+}
+
+.info h3{
+    font-size:1rem;
+}
+
+.info p{
+    font-size:0.9rem;
+}
+
+.botoes button{
+    font-size:0.8rem;
+}
+.raridade{
+    font-weight:bold;
+    margin:10px 0;
+}
+
+.comum{
+    color:green;
+}
+
+.rara{
+    color:blue;
+}
+
+.lendaria{
+    color:goldenrod;
+}
+
+.repetida{
+    color:red;
+    font-weight:bold;
+}
+
+.botoes{
+    display:flex;
+    gap:10px;
+    margin-top:10px;
+}
+
+.botoes button{
+    flex:1;
+    padding:10px;
+    border:none;
+    border-radius:8px;
+    cursor:pointer;
+}
+
+.favorito{
+    border:4px solid gold;
+    box-shadow:0 0 20px gold;
+}
+
+.btnFav{
+    background:gold;
+}
+
+.btnExcluir{
+    background:crimson;
+    color:white;
+}
+
+.checkbox-container{
+    display:flex;
+    align-items:center;
+    gap:10px;
+    margin:15px 0;
+    font-size:18px;
+    font-weight:bold;
+}
+
+.checkbox-container input{
+    width:auto;
+    margin:0;
+    transform:scale(1.2);
+}
+
+.textoRepetida{
+    color:red;
+    font-weight:bold;
+    margin-top:8px;
+}
+
+.info p{
+    margin-top:5px;
+}
